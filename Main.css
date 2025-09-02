@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #111;
+    color: #fff;
+  }
+  nav{
+    display: flex;
+    margin: 2% 4%;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: transparent;
+    position: fixed;
+}
+nav .nav-left img{
+    object-fit: contain;
+    width: 150px;
+    margin-top: -30px;
+}
+nav .nav-middle ul{
+    list-style: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    color: hsl(0, 2%, 68%);
+    transition: 1.6s;
+    padding: 10px 12px;
+}
+nav .nav-middle ul li{
+    padding: 0px 20px;
+    font-size: 1rem;
+    font-weight: 300;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #b4b2b2;
+    margin: -10px 0px;
+}
+nav .nav-middle ul li:hover{
+    color:#fff;
+    transition: 0.6s;
+    cursor: pointer;
+
+}
+nav .nav-right a{
+    text-decoration: none;
+    color: hsl(0, 2%, 68%);
+    padding: 0px 0px;
+    font-size: 1rem;
+    transition: 0.6s;
+    margin-right: 70px;
+}
+nav .nav-right a:hover{
+    color: #fff;
+}
+nav .nav-right{
+    display: flex;
+    margin: 0 0 0 90px;
+}
+.nav-right .profile img{
+    object-fit: contain;
+    width: 40px;
+    margin: 0px 10px;
+    border-radius: 30px;
+}
+.nav-right .profile {
+    display: flex;
+    border-radius: 20px;
+    margin-right: 120px;
+}
+.banner video{
+      width: 100%;
+      
+}
+.ban{
+      margin: -5px 0px 0px 0px;
+} 
+section .posters{
+      display: flex;
+      overflow-y: hidden;
+      overflow-x: scroll;
+      margin:1% 2%; 
+}
+section .posters::-webkit-scrollbar{
+      display: none;
+}
+section .posters .posters-title .poster{
+      height: 180px;
+      margin: 0% 5px;
+      transition: transform 420ms;
+}
+section .posters .posters:hover{
+      transform: scale(1.09);
+}
+section h2{
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 400;
+      padding: 1% 2%;
+}
+section .posters .posters-title h3{
+      font-size: 1rem;
+      font-weight: 400;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      color: #ffff;
+      text-align: center;
+}
+nav .logo{
+      width: 115px;
+      height: 90px;
+      object-fit: contain;
+      margin: -15px 10px 10px 40px;
+}
+nav{
+      position: fixed;
+      display: flex;
+      z-index: 1;
+      justify-content: space-between;
+      width: 100%;
+}
+nav .p1{
+      color: #d8dbd4;
+}
+nav .banner-buttons{
+      padding-right: -90px;
+      margin: 10px -55px 2px -250px;
+      border-radius: 5px;
+      border: none;
+}
+  
+footer{
+      padding: 50px 15% 10px;
+      border-top: 5px solid #333;
+      color: #666;
+}
+footer h1{
+      font-size: 20px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 400;
+      margin-bottom: 30px
+}
+footer .column{
+    margin: 10px 50px;
+}
+footer .row{
+      display: flex;
+      align-items: flex-start;
+      padding: 10px 0px;
+}
+footer .column a{
+      text-decoration: none;
+      color: #666;
+      font-size: 15px;
+      font-weight: 300;
+      font-family: Arial, Helvetica, sans-serif;
+      display: block;
+      padding: 10px 0px;
+}
+.language{
+      background: transparent;
+      border: 2px solid #666;
+      font-size: 1rem;
+      color: #666;
+      border-radius: 3px;
+      margin: 10px 50px;
+      padding: 4px;
+}
+footer h3{
+      margin: 10px 50px;
+      font-size: 15px;
+      font-weight: 300;
+      font-family: Arial, Helvetica, sans-serif;
+}
+i{
+      padding: 4px;
+  
+}
+.banners{
+      margin: -12% 0 0 0;
+}
